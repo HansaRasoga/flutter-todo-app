@@ -1,40 +1,40 @@
-\# To-Do App (Flutter)
+﻿# To-Do App (Flutter)
 
 
 
-A mobile To-Do application built with Flutter as part of \*\*Module 02: UI Development \& Navigation\*\* of my internship with Codomax Digital Solutions.
+A mobile To-Do application built with Flutter as part of **Module 02: UI Development \& Navigation** of my internship with Codomax Digital Solutions.
 
 
 
-\## Features
+## Features
 
-\- Add tasks with a title and category (Personal, Work, Study, Shopping)
+- Add tasks with a title and category (Personal, Work, Study, Shopping)
 
-\- Delete tasks by swiping or with the delete icon, with an \*\*Undo\*\* option
+- Delete tasks by swiping or with the delete icon, with an **Undo** option
 
-\- Mark tasks as done, with a live progress card
+- Mark tasks as done, with a live progress card
 
-\- Filter tasks by category
+- Filter tasks by category
 
-\- Form validation (empty and too-short titles are rejected)
+- Form validation (empty and too-short titles are rejected)
 
-\- Multi-screen navigation using named routes
+- Multi-screen navigation using named routes
 
 
 
-\## UI Components Used
+## UI Components Used
 
 Buttons (FilledButton, FloatingActionButton), form inputs (TextFormField, DropdownButtonFormField), list views (ListView.builder), cards, chips, snackbars, and image assets.
 
 
 
-\## Screenshots
+## Screenshots
 
 | Empty state | Add task | Validation |
 
 |---|---|---|
 
-| !\[Empty](screenshots/01-empty-state.jpg) | !\[Add](screenshots/02-add-task-form.jpg) | !\[Validation](screenshots/03-validation-error.jpg) |
+| ![Empty](screenshots/01-empty-state.jpg) | ![Add](screenshots/02-add-task-form.jpg) | ![Validation](screenshots/03-validation-error.jpg) |
 
 
 
@@ -42,7 +42,7 @@ Buttons (FilledButton, FloatingActionButton), form inputs (TextFormField, Dropdo
 
 |---|---|---|
 
-| !\[List](screenshots/04-task-list.jpg) | !\[Filter](screenshots/05-category-filter.jpg) | !\[Undo](screenshots/06-delete-undo.jpg) |
+| ![List](screenshots/04-task-list.jpg) | ![Filter](screenshots/05-category-filter.jpg) | ![Undo](screenshots/06-delete-undo.jpg) |
 
 
 
@@ -50,11 +50,11 @@ Buttons (FilledButton, FloatingActionButton), form inputs (TextFormField, Dropdo
 
 |---|---|
 
-| !\[Done](screenshots/07-task-completed.jpg) | !\[Tests](screenshots/08-flutter-test-pass.jpg) |
+| ![Done](screenshots/07-task-completed.jpg) | ![Tests](screenshots/08-flutter-test-pass.png) |
 
 
 
-\## Project Structure
+## Project Structure
 
 ```
 
@@ -64,15 +64,15 @@ assets/                        # Image assets
 
 lib/
 
-├── main.dart                  # App entry, theme, routes
+â”œâ”€â”€ main.dart                  # App entry, theme, routes
 
-├── models/task.dart           # Task model + category colors/icons
+â”œâ”€â”€ models/task.dart           # Task model + category colors/icons
 
-└── screens/
+â””â”€â”€ screens/
 
-&#x20;   ├── home\_screen.dart       # Task list, filters, progress card
+&#x20;   â”œâ”€â”€ home_screen.dart       # Task list, filters, progress card
 
-&#x20;   └── add\_task\_screen.dart   # Add task form with validation
+&#x20;   â””â”€â”€ add_task_screen.dart   # Add task form with validation
 
 screenshots/                   # Test screenshots
 
@@ -82,7 +82,7 @@ test/                          # Widget test
 
 
 
-\## Run Locally
+## Run Locally
 
 ```bash
 
@@ -94,13 +94,15 @@ flutter run
 
 
 
-\## Tech
+## Tech
 
 Flutter, Dart
 
 
 
-\## Author
+## Author
 
-Thuiyahannadige Hansa Rasoga Fernando — https://www.linkedin.com/in/hansa-rasoga-3a35102a9/
+Thuiyahannadige Hansa Rasoga Fernando â€” https://www.linkedin.com/in/hansa-rasoga-3a35102a9/
+
+
 
